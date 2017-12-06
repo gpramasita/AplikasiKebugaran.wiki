@@ -1,14 +1,14 @@
-## .JAVA
+# .JAVA
 
-package com.example.gpramasita.aplikasikebugaran;
-import android.support.v7.app.AppCompatActivity;
-import android.os.Bundle;
-import android.support.v7.app.AppCompatActivity;
-import android.view.View;
-import android.widget.EditText;
-import android.widget.TextView;
+    package com.example.gpramasita.aplikasikebugaran;
+    import android.support.v7.app.AppCompatActivity;
+    import android.os.Bundle;
+    import android.support.v7.app.AppCompatActivity;
+    import android.view.View;
+    import android.widget.EditText;
+    import android.widget.TextView;
 
-public class MainActivity extends AppCompatActivity {
+    public class MainActivity extends AppCompatActivity {
 
     private EditText height;
     private EditText weight;
