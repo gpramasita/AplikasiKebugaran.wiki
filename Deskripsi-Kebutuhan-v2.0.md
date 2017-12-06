@@ -6,7 +6,7 @@ Daftar kebutuhan fungsional yang dideskripsikan menurut perspektif pengguna adal
 | ------------- | ------------- | ------------- | ------------- |
 | 1.  | APP-1-01  | Menghitung BMI  | Fungsi untuk menghitung apakah berat badan sudah cukup ideal atau belum |
 | 2.  | APP-1-02  | Menampilkan Rekomendasi Makanan  | Fungsi untuk menampilkan makanan untuk diet sehat, sesuai dengan hasil perhitungan  |
-| 3.  | APP-1-03  | Menghitung Kalori  | Fungsi untuk menghitung jumlah kalori dari bahan makanan yang akan dimakan |
+| 3.  | APP-1-03  | Menghitung Berat Badan Ideal  | Fungsi untuk menghitung perkiraan berat badan sehat yang diinginkan |
 
 ### Kebutuhan Non-Fungsional
 Daftar kebutuhan non-fungsional yang dideskripsikan menurut perspektif umum, sebagai berikut,
@@ -61,16 +61,16 @@ Diagram diatas merupakan Use Case dari Aplikasi Kebugaran, dimana seorang aktor 
 | Post-Kondisi  | Menampilkan hasil rekomendasi makanan sehat  |
 | Alternatif  | -  |
 
-* Use Case Scenario Menghitung Kalori
+* Use Case Scenario Menghitung Berat Badan Ideal
 
 | Item  | Deskripsi |
 | ------------- | ------------- |
-| Nama Use Case  | Menghitung Kalori  |
-| Deskripsi  | Menghitung inputan jenis makanan yang dikonsumsi oleh user, sehingga user dapat mengetahui berapa banyak kalori yang ia makan  |
+| Nama Use Case  | Menghitung Berat Badan Ideal  |
+| Deskripsi  | Menghitung berat badan sehat yang ideal untuk dijadikan target untuk diet sehat  |
 | Aktor  | User  |
 | Pra-Kondisi  | -  |
 | Tindakan  | 1. Sistem meminta inputan kepada user makanan yang ia makan pada form yang disediakan |
 |  |2. Inputan user masuk ke dalam sistem  |
 |  |3. Sistem menampilkan hasil perhitungan dari inputan user  |
-| Post-Kondisi  | Menampilkan hasil perhitungan dari user dan rekomendasi makanan sehat  |
+| Post-Kondisi  | Menampilkan hasil perhitungan dari user  |
 | Alternatif  | -  |
