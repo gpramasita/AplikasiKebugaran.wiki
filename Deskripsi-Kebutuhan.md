@@ -34,3 +34,13 @@ Aplikasi dikembangkan dengan menggunakan bahasa pemrograman java pada Android St
 Diagram diatas merupakan Use Case dari Aplikasi Kebugaran, dimana seorang aktor yaitu User dapat melakukan dua kegiatan pada aplikasi ini, yang diantaranya adalah "Menghitung BMI" dan "Menampilkan Rekomendasi Makanan".
 
 **2. Use Case Scenario**
+
+| Item  | Deskripsi |
+| ------------- | ------------- |
+| Nama Use Case  | Content Cell  |
+| Deskripsi  | Content Cell  |
+| Aktor  | Content Cell  |
+| Pra-Kondisi  | Content Cell  |
+| Tindakan  | Content Cell  |
+| Post-Kondisi  | Content Cell  |
+| Alternatif  | Content Cell  |
