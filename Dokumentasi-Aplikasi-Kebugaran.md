@@ -1,4 +1,5 @@
 # tampilan berat badan
+![](33658434-4978985a-daaf-11e7-837e-9869fe06a577)
 ## onCreate
 height = (EditText) findViewById(R.id.height);
  <LinearLayout
