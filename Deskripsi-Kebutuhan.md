@@ -34,13 +34,28 @@ Aplikasi dikembangkan dengan menggunakan bahasa pemrograman java pada Android St
 Diagram diatas merupakan Use Case dari Aplikasi Kebugaran, dimana seorang aktor yaitu User dapat melakukan dua kegiatan pada aplikasi ini, yang diantaranya adalah "Menghitung BMI" dan "Menampilkan Rekomendasi Makanan".
 
 **2. Use Case Scenario**
+* Use Case Scenario Menghitung BMI
 
 | Item  | Deskripsi |
 | ------------- | ------------- |
-| Nama Use Case  | Content Cell  |
-| Deskripsi  | Content Cell  |
-| Aktor  | Content Cell  |
-| Pra-Kondisi  | Content Cell  |
-| Tindakan  | Content Cell  |
-| Post-Kondisi  | Content Cell  |
-| Alternatif  | Content Cell  |
+| Nama Use Case  | Menghitung BMI  |
+| Deskripsi  | Menghitung body mass index berdasarkan berat badan dan tinggi badan yang diinputkan pada form  |
+| Aktor  | User  |
+| Pra-Kondisi  | -  |
+| Tindakan  | 1. User memasukkan inputan berat badan dan tinggi badan |
+| |2. Sistem menerima inputan dan menghitung BMI |
+| Post-Kondisi  | Menampilkan rekomendasi makanan sehat sesuai dengan range BMI  |
+| Alternatif  | -  |
+
+* Use Case Scenario Menampilkan Rekomendasi Makanan
+
+| Item  | Deskripsi |
+| ------------- | ------------- |
+| Nama Use Case  | Menampilkan Rekomendasi Makanan  |
+| Deskripsi  | Menampilkan rekomendasi makanan apa saja yang sesuai dengan range yang sudah ditentukan untuk mendapatkan hasil makanan sehat  |
+| Aktor  | User  |
+| Pra-Kondisi  | User harus memasukkan inputan pada form BMI  |
+| Tindakan  | 1.Sistem mengambil data dari database sesuai dengan perhitungan pada inputan user |
+|  |2.Sistem menampilkan hasil yang sesuai dari database  |
+| Post-Kondisi  | Menampilkan hasil rekomendasi makanan sehat  |
+| Alternatif  | -  |
