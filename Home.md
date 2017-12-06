@@ -30,6 +30,6 @@ Aplikasi dikembangkan dengan menggunakan bahasa pemrograman java pada Android St
 # Pemodelan Kebutuhan
 **1. Use Case**
 
-![Use Case Diagram Aplikasi Kebugaran](https://drive.google.com/file/d/1ClEi41wTv-fjE9rZKPr7-KZvEKHtHdpM/view?usp=sharing)
+![Use Case Diagram Aplikasi Kebugaran](https://user-images.githubusercontent.com/24559571/33656463-b9bd54cc-daa8-11e7-8935-488c19ad8dca.png)
 
 **2. Use Case Scenario**
