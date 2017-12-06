@@ -1,6 +1,6 @@
 # tampilan berat badan
-![](33658434-4978985a-daaf-11e7-837e-9869fe06a577)
 ## onCreate
+33658434-4978985a-daaf-11e7-837e-9869fe06a577
 height = (EditText) findViewById(R.id.height);
  <LinearLayout
         android:layout_width="match_parent"
