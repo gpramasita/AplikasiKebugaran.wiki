@@ -1,25 +1,20 @@
 ## Desain Aplikasi Kebugaran v1.1
 Berikut ini adalah desain Aplikasi Kebugaran pada versi 1.1
-1. Halaman Menghitung BMI
+1. Halaman Menu Menghitung BMI
 
-![BMI](https://user-images.githubusercontent.com/34299584/33658434-4978985a-daaf-11e7-837e-9869fe06a577.jpg)
+![BMI](https://user-images.githubusercontent.com/34299584/33665627-2c08bad2-daca-11e7-97e7-1335ef514ac0.jpg)
 
-Pada bagian user interface BMI diadakan Change Minor dengan di tambahkannya fitur gender.
+Gambar di atas adalah desain halaman awal pada apli kasi yang kami buat. Pada halaman awal ini terdapat fitur BMI yang nantinya untuk menghitung dan memberi solusi pada user.
 
-2. Halaman Input Makanan untuk menghitung kalori makanan
+2. Halaman Input Data Perhitungan dan Hasil BMI
 
-![InputMakan](https://user-images.githubusercontent.com/34299584/33658465-60c238ae-daaf-11e7-86b3-5f5e9c6ee75c.jpg)
+![InputMakan](https://user-images.githubusercontent.com/34299584/33665638-35c7e066-daca-11e7-9e7b-4a21402e1975.jpg)
 
-Pada user interface di awal terdapat 2 pilihan yaitu BMI dan Kebugaran, setelah user memilih kebugaran maka akan muncul gambar diatas. Pada bagian ini user di minta untuk menginputkan makanan yang dia konsumsi pada saat itu yang kemudian akan keluar berapa kalori pada setiap makanan. Di bagian ini kami menyediakan 3 buah inputan.
+Setelah memilih fitur BMI user akan di hadapkan pada halaman BMI. User diminta untuk meng inputkan tinggi badan dan berat badan. “Hitung” pada halaman ini berfungsi sebagai tombol untuk memproses inputan. Pada bagian bawah “Hitung” terdapat 3 bagian :
+1. Output dari inputan user
+2. Status dari user tersebut apakah kurus, normal, atau kegemukan/Obesitas
+3. Saran yang di berikan sistem kepada user dalam kondisi tertentu
 
-3. Halaman Total Perhitungan Kalori dan Saran Makanan Sehat
 
-![hitungKalori](https://user-images.githubusercontent.com/34299584/33658465-60c238ae-daaf-11e7-86b3-5f5e9c6ee75c.jpg)
-
-Setelah menekan tombol enter semua inputan akan di hitung kalorinya. Pada halaman ini terdapat 2 bagian yaitu:
-* Total Kalori
-Total kalori adalah total dari kalori makanan yang di konsumsi oleh user
-* Saran/Solusi
-Bagian ini akan memberikan saran makanan sehat yang harus di konsumsi agar kesehatan tetap terjaga.
 
 
