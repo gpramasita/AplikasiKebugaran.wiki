@@ -1,4 +1,6 @@
 # tampilan berat badan
+## onCreate
+height = (EditText) findViewById(R.id.height);
  <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -28,6 +30,8 @@
     </LinearLayout>
 
 # Tampilan Tinggi Badan
+## onCreate
+ weight = (EditText) findViewById(R.id.weight);
 <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -55,6 +59,8 @@
             android:textSize="20sp" />
     </LinearLayout>
 # Tampilan Hasil BMI
+## onCreate
+ result = (TextView) findViewById(R.id.result);
  <Button
         android:id="@+id/calc"
         android:layout_width="wrap_content"
