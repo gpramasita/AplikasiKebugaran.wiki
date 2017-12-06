@@ -79,7 +79,7 @@
         }
     }
 ## Hasil BMI & status tubuh
- private void displayBMI(float bmi) {
+        private void displayBMI(float bmi) {
         String bmiLabel = "";
 
         if (Float.compare(bmi, 15f) <= 0) {
@@ -106,10 +106,10 @@
 }
 
 # layout
--<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+   -<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+   <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/activity_main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -196,7 +196,7 @@
         android:layout_marginTop="25dp"
         android:textSize="20sp"/>
 
-</android.support.constraint.ConstraintLayout>
-</LinearLayout>
+     </android.support.constraint.ConstraintLayout>
+     </LinearLayout>
 
 # Change Minor V1.1
