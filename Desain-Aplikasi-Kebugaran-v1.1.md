@@ -12,7 +12,7 @@ Gambar di atas adalah desain halaman awal pada apli kasi yang kami buat. Pada ha
 
 Setelah memilih fitur BMI user akan di hadapkan pada halaman BMI. User diminta untuk meng inputkan tinggi badan dan berat badan. “Hitung” pada halaman ini berfungsi sebagai tombol untuk memproses inputan. Pada bagian bawah “Hitung” terdapat 3 bagian :
 1. Output dari inputan user
-2. Status dari user tersebut apakah kurus, normal, atau kegemukan/Obesitas
+2. Status dari user tersebut apakah kurus, normal, atau kegemukan/obesitas
 3. Saran yang di berikan sistem kepada user dalam kondisi tertentu
 
 
