@@ -26,3 +26,31 @@
             android:inputType="number|numberDecimal"
             android:textSize="20sp" />
     </LinearLayout>
+
+# Tampilan Tinggi Badan
+<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="44dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="50dp"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:text="Tinggi"
+            android:textSize="25sp" />
+
+        <EditText
+            android:id="@+id/height"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_weight="1"
+            android:ems="6"
+            android:inputType="number|numberDecimal"
+            android:textSize="20sp" />
+    </LinearLayout>
