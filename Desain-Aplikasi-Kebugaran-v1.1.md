@@ -4,7 +4,7 @@ Berikut ini adalah desain Aplikasi Kebugaran pada versi 1.1
 
 ![BMI](https://user-images.githubusercontent.com/34299584/33665627-2c08bad2-daca-11e7-97e7-1335ef514ac0.jpg)
 
-Gambar di atas adalah desain halaman awal pada apli kasi yang kami buat. Pada halaman awal ini terdapat fitur BMI yang nantinya untuk menghitung dan memberi solusi pada user.
+Gambar di atas adalah desain halaman awal pada aplikasi yang kami buat. Pada halaman awal ini terdapat fitur BMI yang nantinya untuk menghitung dan memberi solusi pada user.
 
 2. Halaman Input Data Perhitungan dan Hasil BMI
 
