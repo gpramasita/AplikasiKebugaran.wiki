@@ -1,4 +1,4 @@
-# .JAVA
+##.JAVA
 
 package com.example.gpramasita.aplikasikebugaran;
 import android.support.v7.app.AppCompatActivity;
