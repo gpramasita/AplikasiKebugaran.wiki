@@ -1,6 +1,6 @@
 # tampilan berat badan
 ## onCreate
-height = (EditText) findViewById(R.id.height);
+ weight = (EditText) findViewById(R.id.weight);
  <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -31,7 +31,7 @@ height = (EditText) findViewById(R.id.height);
 
 # Tampilan Tinggi Badan
 ## onCreate
- weight = (EditText) findViewById(R.id.weight);
+height = (EditText) findViewById(R.id.height);
 <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
