@@ -60,9 +60,10 @@
         }
         bmiLabel = bmi+ "\n\n" + bmiLabel;
         result.setText(bmiLabel);
+      }
     }
-  }
-  }
+    }
+
 ## Menghitung BMI
     public void calculateBMI(View v) {
         String heightStr = height.getText().toString();
@@ -78,6 +79,7 @@
             displayBMI(bmi);
         }
     }
+
 ## Hasil BMI & status tubuh
         private void displayBMI(float bmi) {
         String bmiLabel = "";
@@ -101,17 +103,16 @@
         }
         bmiLabel = bmi+ "\n\n" + bmiLabel;
         result.setText(bmiLabel);
-    }
-  }
-  }
+      }
+   }
+   } 
 
 # layout
    -<android.support.constraint.ConstraintLayout 
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    
-   <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" 
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/activity_main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
