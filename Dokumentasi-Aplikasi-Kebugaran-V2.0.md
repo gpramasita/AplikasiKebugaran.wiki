@@ -185,32 +185,33 @@
 # Change Minor V2.1
 ## .JAVA
 ### Ideal.java
-    package com.example.gpramasita.aplikasikebugaran;
+       package com.example.gpramasita.aplikasikebugaran;
 
-    import android.content.Intent;
-    import android.os.Bundle;
-    import android.support.annotation.Nullable;
-    import android.support.v7.app.AppCompatActivity;
-    import android.view.View;
-    import android.widget.Button;
-    import android.widget.EditText;
-    import android.widget.RadioButton;
-    import android.widget.RadioGroup;
-    import android.widget.TextView;
+       import android.content.Intent;
+       import android.os.Bundle;
+       import android.support.annotation.Nullable;
+       import android.support.v7.app.AppCompatActivity;
+       import android.view.View;
+       import android.widget.Button;
+       import android.widget.EditText;
+       import android.widget.RadioButton;
+       import android.widget.RadioGroup;
+       import android.widget.TextView;
 
-      public class Ideal extends AppCompatActivity implements View.OnClickListener {
-      private EditText height;
-      private TextView result;
-      private String idealLabel = "";
-      private Button calc;
-      private RadioButton rbPria;
-      private RadioButton rbWanita;
-      private RadioGroup rgGender;
-      private RadioButton rbTerpilih;
-      private String gender;
+      
+       public class Ideal extends AppCompatActivity implements View.OnClickListener {
+         private EditText height;
+         private TextView result;
+         private String idealLabel = "";
+         private Button calc;
+         private RadioButton rbPria;
+         private RadioButton rbWanita;
+         private RadioGroup rgGender;
+         private RadioButton rbTerpilih;
+         private String gender;
 
-      @Override
-      protected void onCreate(@Nullable Bundle savedInstanceState) {
+        @Override
+        protected void onCreate(@Nullable Bundle savedInstanceState) {
           super.onCreate(savedInstanceState);
           setContentView(R.layout.ideal);
 
@@ -223,15 +224,15 @@
 
           calc.setOnClickListener(this);
 
-       }
+          }
 
-    @Override
-    public void onClick(View v) {
-        Intent dariMain = getIntent();
-        float bmi = dariMain.getFloatExtra("bmi", 0);
+        @Override
+        public void onClick(View v) {
+           Intent dariMain = getIntent();
+           float bmi = dariMain.getFloatExtra("bmi", 0);
 
-        String heightStr = height.getText().toString();
-        if (heightStr != null && !"".equals(heightStr)
+          String heightStr = height.getText().toString();
+          if (heightStr != null && !"".equals(heightStr)
                 && bmi != 0  &&  !"".equals(bmi)) {
             float heightValue = Float.parseFloat(heightStr);
             float bmii = bmi;
@@ -239,10 +240,10 @@
             int selectedId = rgGender.getCheckedRadioButtonId();
 
                    this.rbTerpilih = (RadioButton) findViewById(selectedId);
-   //            gender = this.rbTerpilih.getText().toString();
+            //            gender = this.rbTerpilih.getText().toString();
 
 
-            if (rbPria.isChecked()){
+              if (rbPria.isChecked()){
                 ideal = (heightValue - 100) - (((heightValue - 100)/100) * 10);
 
 
