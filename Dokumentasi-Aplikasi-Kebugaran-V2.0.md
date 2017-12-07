@@ -123,7 +123,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
-   @ -71,6 +15,14 @@
+        @ -71,6 +15,14 @@
         android:text="hitung BMI"
         />
 
