@@ -235,6 +235,30 @@
         bmiLabel = bmi+ "\n\n" + bmiLabel;
         result.setText(bmiLabel);
 
+## layout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="25dp"
+        android:layout_marginTop="10dp"
+        android:onClick="calculateBMI"
+        android:text="hitung BMI"
+        />
+      @ -77,7 +77,12 @@
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="25dp"
+        android:layout_marginTop="15dp"
+        android:textSize="20sp"/>
+
+    <TextView
+        android:id="@+id/tvRekomendasi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+   </LinearLayout>
+
 # Change Minor V1.2
     package com.example.gpramasita.aplikasikebugaran;
 
@@ -312,5 +336,20 @@
     }
    }
 
+## Layout
+     <TextView
+        android:id="@+id/result"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="15dp"
+        android:textSize="20sp"/>
 
+     <TextView
+        android:id="@+id/tvRekomendasi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+     </LinearLayout>
 
