@@ -182,7 +182,7 @@
       }
   }
 
-# Change Minor V2.1
+# Minor Change V2.1
 ## .JAVA
 ### Ideal.java
        package com.example.gpramasita.aplikasikebugaran;
@@ -240,10 +240,7 @@
             int selectedId = rgGender.getCheckedRadioButtonId();
 
                    this.rbTerpilih = (RadioButton) findViewById(selectedId);
-            //            gender = this.rbTerpilih.getText().toString();
-
-
-              if (rbPria.isChecked()){
+            if (rbPria.isChecked()){
                 ideal = (heightValue - 100) - (((heightValue - 100)/100) * 10);
 
 
@@ -254,54 +251,11 @@
                }
                idealLabel = "berat ideal anda adalah " + ideal + " kg";
                result.setText(idealLabel);
-        //            float ideal = (heightValue - 100) - (((heightValue - 100)/100) * 10);
-        //
-        //            idealLabel = "berat ideal anda adalah " + ideal + " kg";
-        //            result.setText(idealLabel);
+        
                  }
                }
 
-        //    public void calculateIdeal(View v) {
-        //        String nama = intentDariInput.getStringExtra("nama");
-        //        String heightStr = height.getText().toString();
-        //        String weightStr = weight.getText().toString();
-        //
-        //        if (heightStr != null && !"".equals(heightStr)
-        //                && weightStr != null  &&  !"".equals(weightStr)) {
-        //            float heightValue = Float.parseFloat(heightStr) / 100;
-        //            float weightValue = Float.parseFloat(weightStr);
-        //
-        //            float ideal = weightValue / (heightValue * heightValue);
-        //
-        //            displayIdeal(ideal);
-        //        }
-        //    }
-
-        //        private void displayIdeal(float ideal) {
-        //            String bmiLabel = "";
-        //
-        //        if (Float.compare(ideal, 15f) <= 0) {
-        //                bmiLabel = "Sangat Sangat Kurus \n\n Rekomendasi: Perbanyak konsumsi protein hewani dan serat";
-        //        } else if (Float.compare(ideal, 15f) > 0  &&  Float.compare(ideal, 16f) <= 0) {
-        //                bmiLabel = "Sangat Kurus \n\n Rekomendasi: Perbanyak konsumsi protein hewani dan serat";
-        //        } else if (Float.compare(ideal, 16f) > 0  &&  Float.compare(bmi, 18.5f) <= 0) {
-        //                bmiLabel = "Kurus \n\n Rekomendasi: Perbanyak konsumsi protein hewani dan serat";
-        //        } else if (Float.compare(ideal, 18.5f) > 0  &&  Float.compare(bmi, 25f) <= 0) {
-        //                bmiLabel = "Normal \n\n Rekomendasi: Pertahankan konsumsi protein hewani dan serat";
-        //        } else if (Float.compare(ideal, 25f) > 0  &&  Float.compare(bmi, 30f) <= 0) {
-        //               bmiLabel = "Gemuk \n\n Rekomendasi: Kurangi konsumsi protein hewani dan perbanyak serat";
-        //        } else if (Float.compare(bmi, 30f) > 0  &&  Float.compare(bmi, 35f) <= 0) {
-        //          bmiLabel = "Obesitas Tingkat I \n\n Rekomendasi: Kurangi konsumsi protein hewani dan perbanyak serat";
-        //        } else if (Float.compare(bmi, 35f) > 0  &&  Float.compare(bmi, 40f) <= 0) {
-        //        bmiLabel = "Obesitas Tingkat II \n\n Rekomendasi: Kurangi konsumsi protein hewani dan perbanyak serat";
-        //        } else {
-        //        bmiLabel = "Obesitas Tingkat III \n\n Rekomendasi: Kurangi konsumsi protein hewani dan perbanyak serat";
-        //            }
-
-        //            bmiLabel = "berat ideal anda adalah "ideal+ " kg";
-        //            result.setText(bmiLabel);
-        //        }
-                }
+           }
 
 ### InputBMI.java
     package com.example.gpramasita.aplikasikebugaran;
@@ -605,7 +559,7 @@
 
       </LinearLayout>
 
-## Change Minor V2.2
+## Minor Change V2.2
      <TextView
         android:id="@+id/result"
         android:layout_width="match_parent"
