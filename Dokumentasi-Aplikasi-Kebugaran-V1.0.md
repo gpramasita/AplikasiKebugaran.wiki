@@ -202,7 +202,7 @@
      </android.support.constraint.ConstraintLayout>
      </LinearLayout>
 
-# Change Minor V1.1
+# Minor Change V1.1
 ## .java
         public class MainActivity extends AppCompatActivity {
         String bmiLabel = "";
@@ -259,7 +259,7 @@
 
    </LinearLayout>
 
-# Change Minor V1.2
+# Minor Change V1.2
     package com.example.gpramasita.aplikasikebugaran;
 
     import android.content.Intent;
