@@ -5,7 +5,6 @@ Daftar kebutuhan fungsional yang dideskripsikan menurut perspektif pengguna adal
 | No.  | Kode Fungsi | Nama Fungsi  | Deskripsi |
 | ------------- | ------------- | ------------- | ------------- |
 | 1.  | APP-1-01  | Menghitung BMI  | Fungsi untuk menghitung apakah berat badan sudah cukup ideal atau belum |
-| 2.  | APP-1-02  | Menampilkan Kriteria Tubuh  | Fungsi untuk menampilkan jenis tubuh apakah sudah termasuk dalam kriteria kurus, normal atau gemuk  |
 
 ### Kebutuhan Non-Fungsional
 Daftar kebutuhan non-fungsional yang dideskripsikan menurut perspektif umum, sebagai berikut,
@@ -32,7 +31,7 @@ Aplikasi dikembangkan dengan menggunakan bahasa pemrograman java pada Android St
 
 ![Use Case Diagram Aplikasi Kebugaran](https://user-images.githubusercontent.com/24559571/33692961-a117abd2-db22-11e7-90a3-dc56ac9a736b.png)
 
-Diagram diatas merupakan Use Case dari Aplikasi Kebugaran, dimana seorang aktor yaitu User dapat melakukan dua kegiatan pada aplikasi ini, yang diantaranya adalah "Menghitung BMI" dan "Menampilkan Rekomendasi Makanan".
+Diagram diatas merupakan Use Case dari Aplikasi Kebugaran, dimana seorang aktor yaitu User dapat melakukan dua kegiatan pada aplikasi ini, yang diantaranya adalah "Menghitung BMI".
 
 **2. Use Case Scenario**
 * Use Case Scenario Menghitung BMI
