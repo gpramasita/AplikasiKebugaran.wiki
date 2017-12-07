@@ -5,7 +5,7 @@ Daftar kebutuhan fungsional yang dideskripsikan menurut perspektif pengguna adal
 | No.  | Kode Fungsi | Nama Fungsi  | Deskripsi |
 | ------------- | ------------- | ------------- | ------------- |
 | 1.  | APP-1-01  | Menghitung BMI  | Fungsi untuk menghitung apakah berat badan sudah cukup ideal atau belum |
-| 2.  | APP-1-02  | Menampilkan Kriteria Tubuh  | Fungsi untuk menampilkan jenis tubuh apakah sudah termasuk dalam kriteria kurus, normal atau gemuk  |
+| 2.  | APP-1-02  | Menampilkan Rekomendasi Makanan  | Fungsi untuk menampilkan rekomendasi makanan sesuai dengan range BMI  |
 
 ### Kebutuhan Non-Fungsional
 Daftar kebutuhan non-fungsional yang dideskripsikan menurut perspektif umum, sebagai berikut,
