@@ -31,6 +31,7 @@ Aplikasi dikembangkan dengan menggunakan bahasa pemrograman java pada Android St
 **1. Use Case**
 
 ![Use Case Diagram Aplikasi Kebugaran](https://user-images.githubusercontent.com/24559571/33677452-68597488-daeb-11e7-9a66-12979be96573.png)
+
 Diagram diatas merupakan Use Case dari Aplikasi Kebugaran, dimana seorang aktor yaitu User dapat melakukan dua kegiatan pada aplikasi ini, yang diantaranya adalah "Menghitung BMI" dan "Menampilkan Rekomendasi Makanan".
 
 **2. Use Case Scenario**
