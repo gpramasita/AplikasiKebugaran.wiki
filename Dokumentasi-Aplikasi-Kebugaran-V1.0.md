@@ -1,4 +1,4 @@
-# .JAVA
+# .java
 
     package com.example.gpramasita.aplikasikebugaran;
     import android.support.v7.app.AppCompatActivity;
@@ -203,7 +203,7 @@
      </LinearLayout>
 
 # Change Minor V1.1
-## .Java
+## .java
         public class MainActivity extends AppCompatActivity {
         String bmiLabel = "";
 
