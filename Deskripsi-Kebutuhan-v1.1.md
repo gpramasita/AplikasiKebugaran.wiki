@@ -48,16 +48,16 @@ Diagram diatas merupakan Use Case dari Aplikasi Kebugaran, dimana seorang aktor 
 | Post-Kondisi  | Menampilkan rekomendasi makanan sehat sesuai dengan range BMI  |
 | Alternatif  | -  |
 
-* Use Case Scenario Menampilkan Kriteria Tubuh
+* Use Case Scenario Menampilkan Rekomendasi Makanan
 
 | Item  | Deskripsi |
 | ------------- | ------------- |
-| Nama Use Case  | Menampilkan Kriteria Tubuh  |
-| Deskripsi  | Menampilkan kriteria tubuh sesuai dengan range BMI  |
+| Nama Use Case  | Menampilkan Rekomendasi Makanan  |
+| Deskripsi  | Menampilkan rekomendasi makanan sesuai dengan range BMI  |
 | Aktor  | User  |
 | Pra-Kondisi  | User harus memasukkan inputan pada form BMI  |
 | Tindakan  | 1. Sistem mengambil data dari database sesuai dengan perhitungan pada inputan user |
-|  |2. Sistem menampilkan hasil yang sesuai dari database  |
+|  |2. Sistem menampilkan hasil perhitungan dan hasil rekomendasi makanan |
 | Post-Kondisi  | Menampilkan hasil kriteria dari tubuh  |
 | Alternatif  | -  |
 
