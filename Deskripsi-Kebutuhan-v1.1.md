@@ -1,0 +1,68 @@
+## Analisis Kebutuhan
+### Kebutuhan Fungsional
+Daftar kebutuhan fungsional yang dideskripsikan menurut perspektif pengguna adalah sebagai berikut,
+
+| No.  | Kode Fungsi | Nama Fungsi  | Deskripsi |
+| ------------- | ------------- | ------------- | ------------- |
+| 1.  | APP-1-01  | Menghitung BMI  | Fungsi untuk menghitung apakah berat badan sudah cukup ideal atau belum |
+| 2.  | APP-1-02  | Menampilkan Kriteria Tubuh  | Fungsi untuk menampilkan jenis tubuh apakah sudah termasuk dalam kriteria kurus, normal atau gemuk  |
+
+### Kebutuhan Non-Fungsional
+Daftar kebutuhan non-fungsional yang dideskripsikan menurut perspektif umum, sebagai berikut,
+
+| No.  | Kode Fungsi | Nama Fungsi  | Deskripsi |
+| ------------- | ------------- | ------------- | ------------- |
+| 1.  | APP-2-01  | Jam Kerja  | Aplikasi dapat diakses selama 1 X 24 Jam  |
+
+### Kebutuhan Antarmuka
+**1. Antarmuka Pengguna**
+
+Pengguna dapat menggunakan aplikasi yang ada pada perangkat mobilenya sehingga lebih mudah untuk diakses kapan pun melalui smartphone. Selain itu, pengguna juga dapat dengan mudah memasukkan inputan dengan menggunakan keyboard yang ada pada layar touchscreen.
+
+**2. Antarmuka Perangkat Keras**
+
+Dalam antarmuka ini, hal yang paling dibutuhkan adalah koneksi internet, sehingga data dari rekomendasi dapat ditampilkan oleh perangkat.
+
+**3. Antarmuka Perangkat Lunak**
+
+Aplikasi dikembangkan dengan menggunakan bahasa pemrograman java pada Android Studio, sehingga sistem operasi yang dapat menggunakan aplikasi adalah Android.
+
+# Pemodelan Kebutuhan
+**1. Use Case**
+
+![Use Case Diagram Aplikasi Kebugaran](https://user-images.githubusercontent.com/24559571/33677452-68597488-daeb-11e7-9a66-12979be96573.png)
+Diagram diatas merupakan Use Case dari Aplikasi Kebugaran, dimana seorang aktor yaitu User dapat melakukan dua kegiatan pada aplikasi ini, yang diantaranya adalah "Menghitung BMI" dan "Menampilkan Rekomendasi Makanan".
+
+**2. Use Case Scenario**
+* Use Case Scenario Menghitung BMI
+
+| Item  | Deskripsi |
+| ------------- | ------------- |
+| Nama Use Case  | Menghitung BMI  |
+| Deskripsi  | Menghitung body mass index berdasarkan berat badan dan tinggi badan yang diinputkan pada form  |
+| Aktor  | User  |
+| Pra-Kondisi  | -  |
+| Tindakan  | 1. User memasukkan inputan berat badan dan tinggi badan |
+| |2. Sistem menerima inputan dan menghitung BMI |
+| Post-Kondisi  | Menampilkan rekomendasi makanan sehat sesuai dengan range BMI  |
+| Alternatif  | -  |
+
+* Use Case Scenario Menampilkan Kriteria Tubuh
+
+| Item  | Deskripsi |
+| ------------- | ------------- |
+| Nama Use Case  | Menampilkan Kriteria Tubuh  |
+| Deskripsi  | Menampilkan kriteria tubuh sesuai dengan range BMI  |
+| Aktor  | User  |
+| Pra-Kondisi  | User harus memasukkan inputan pada form BMI  |
+| Tindakan  | 1. Sistem mengambil data dari database sesuai dengan perhitungan pada inputan user |
+|  |2. Sistem menampilkan hasil yang sesuai dari database  |
+| Post-Kondisi  | Menampilkan hasil kriteria dari tubuh  |
+| Alternatif  | -  |
+
+### Change Control
+
+| Version  | Deskripsi |
+| ------------- | ------------- |
+| Versi 1.0 | Tampilan aplikasi pertama yang didesain sesuai dengan analisis kebutuhan |
+| Versi 1.1 | Tampilan aplikasi sekarang memiliki rekomendasi makanan |
